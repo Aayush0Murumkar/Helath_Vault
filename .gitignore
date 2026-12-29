@@ -16,3 +16,22 @@
 local.properties
 .env
 debug.keystore
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Firebase configuration - retain locally, exclude from Git
+**/google-services.json
+
+# Signing keys and private certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Service account credentials
+*service-account*.json
